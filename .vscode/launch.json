@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "DS - Playground",
+      "request": "launch",
+      "type": "dart",
+      "program": "packages/handz_ds/example/lib/main.dart"
+    },
+    {
+      "name": "Theme A",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/login_theme_a.dart"
+    },
+    {
+      "name": "Theme B",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/login_theme_b.dart"
+    },
+  ]
+}
